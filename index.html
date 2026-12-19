@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Darshil Parikh, graphic designer</title>
+<meta name="claude:search" content="Portfolio website of a graphic designer, showing brand identity, packaging, posters, social media carousels, editorial layouts and photo manipulation. Visitors browse a project index, open case studies with image galleries, swipe an Instagram carousel and get contact details. A bold ultramarine hero with the designer's name in huge wide type and draggable print-like images scattered on top.">
+<meta name="description" content="Darshil Parikh is a graphic designer from Hyderabad working on brand identity, packaging, posters, social media and editorial design.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="top-bar" class="on-blue">
+  <a class="brand" href="#top">Darshil Parikh</a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section id="top" class="hero" aria-label="Introduction">
+    <div class="prints" id="prints"></div>
+    <h1 class="name"><span>Darshil</span> <span>Parikh</span></h1>
+    <p class="hint">Drag the prints around</p>
+  </section>
+
+  <section class="intro wrap">
+    <p class="lead">Graphic designer from Hyderabad. I make brand identities, packaging, posters, social media campaigns, editorial layouts and photo composites.</p>
+    <p class="status"><span class="dot" aria-hidden="true"></span>Open to freelance projects and internships</p>
+  </section>
+
+  <section id="work" class="index wrap" aria-labelledby="work-h">
+    <h2 id="work-h" class="sec-h">Selected work</h2>
+    <ul class="rows" id="rows"></ul>
+    <img class="peek" id="peek" alt="" aria-hidden="true">
+  </section>
+
+  <div id="cases"></div>
+
+  <section id="about" class="about wrap" aria-labelledby="about-h">
+    <h2 id="about-h" class="sec-h">About</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p class="big">I'm Darshil, an 18-year-old graphic designer. I like taking a brand from a first sketch of the mark all the way to the can, the billboard and the Instagram feed.</p>
+        <p>I completed the Certificate Program in Graphic Design at Reliance Animation Academy, Himayatnagar, Hyderabad, in June 2024. Since then I've worked on identities, packaging, event posters, carousels and print layouts, a few of which are on this page.</p>
+        <h3>What I can help with</h3>
+        <ul class="skills">
+          <li>Logos and brand identity</li>
+          <li>Packaging and labels</li>
+          <li>Posters and ad creatives</li>
+          <li>Instagram posts and carousels</li>
+          <li>Magazine and newspaper layout</li>
+          <li>Photo manipulation</li>
+        </ul>
+      </div>
+      <figure class="cert">
+        <button class="zoom" data-src="img/certificate.webp" data-cap="Certificate of Accomplishment, Certificate Program in Graphic Design, Reliance Animation Academy, June 2024">
+          <img src="img/certificate.webp" width="810" height="610" loading="lazy" alt="Certificate of Accomplishment awarded to Darshil Parikh for the Certificate Program in Graphic Design, Reliance Animation Academy, 13 June 2024">
+        </button>
+        <figcaption>Certificate Program in Graphic Design, Reliance Animation Academy, 2024</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="contact" class="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <h2 id="contact-h"><span class="mask"><span class="in">Got a project? Let's talk.</span></span></h2>
+      <p class="mail">
+        <a href="mailto:darshilparikh666@gmail.com">darshilparikh666@gmail.com</a>
+        <button type="button" id="copy" class="copy">Copy email</button>
+      </p>
+      <ul class="links">
+        <li><span>Phone</span><a href="tel:+918885573797">+91 88855 73797</a></li>
+        <li><span>Instagram</span><a href="https://www.instagram.com/darshil2407/" target="_blank" rel="noopener">@darshil2407</a></li>
+        <li><span>Behance</span><a href="https://www.behance.net/darshilparikh1" target="_blank" rel="noopener">behance.net/darshilparikh1</a></li>
+        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/darshil-parikh-911696273" target="_blank" rel="noopener">in/darshil-parikh</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>© 2026 Darshil Parikh</p>
+  <p>Brand names shown in concept and study pieces belong to their owners.</p>
+  <a href="#top">Back to top</a>
+</footer>
+
+<dialog id="lb" aria-label="Image viewer">
+  <figure>
+    <img id="lb-img" alt="">
+    <figcaption id="lb-cap"></figcaption>
+  </figure>
+  <button type="button" class="lb-btn lb-prev" id="lb-prev" aria-label="Previous image">Prev</button>
+  <button type="button" class="lb-btn lb-next" id="lb-next" aria-label="Next image">Next</button>
+  <button type="button" class="lb-btn lb-close" id="lb-close" aria-label="Close">Close</button>
+</dialog>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/Draggable.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
